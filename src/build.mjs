@@ -1,10 +1,16 @@
 // Static build: renders every page to dist/<path>/index.html and copies assets.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, site, D, serviceUrl, servicesByUrl } from './lib/core.mjs';
+import { ROOT, site, D, BUILD } from './lib/core.mjs';
 import * as P from './pages.mjs';
 
-const DIST = path.join(ROOT, 'dist');
+const DIST = path.resolve(ROOT, process.env.OUT_DIR || 'dist');
+const B = BUILD.base;
+// Prefix root-relative URLs with the base path (for hosting under a sub-path, e.g. GitHub Pages).
+const withBase = (html) => (!B ? html : html
+  .replace(/(\s(?:href|src|action|poster)=")\/(?!\/)/g, `$1${B}/`)
+  .replace(/(\ssrcset=")([^"]+)"/g, (_, a, v) => a + v.split(',').map((x) => x.trim().replace(/^\/(?!\/)/, `${B}/`)).join(', ') + '"')
+  .replace(/url\((["']?)\/(?!\/)/g, `url($1${B}/`));
 const t0 = Date.now();
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
@@ -43,7 +49,7 @@ for (const pg of pages) {
   seen.add(pg.path);
   const file = pg.file ? path.join(DIST, pg.file) : path.join(DIST, pg.path, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, pg.html);
+  fs.writeFileSync(file, withBase(pg.html));
   if (pg.search) search.push(...[].concat(pg.search));
 }
 
@@ -68,10 +74,12 @@ const urls = pages.filter((p) => !p.file).map((p) => {
   return `<url><loc>${site.url}${p.path}</loc><lastmod>${today}</lastmod><priority>${pri}</priority></url>`;
 });
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
+fs.writeFileSync(path.join(DIST, 'robots.txt'), BUILD.preview ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
 fs.writeFileSync(path.join(DIST, 'manifest.webmanifest'), JSON.stringify({
-  name: site.name, short_name: site.shortName, lang: 'uk', start_url: '/', display: 'browser', theme_color: '#0d80c2', background_color: '#ffffff',
-  icons: [{ src: '/assets/brand/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/assets/brand/icon-512.png', sizes: '512x512', type: 'image/png' }],
+  name: site.name, short_name: site.shortName, lang: 'uk', start_url: `${B}/`, display: 'browser', theme_color: '#0d80c2', background_color: '#ffffff',
+  icons: [{ src: `${B}/assets/brand/icon-192.png`, sizes: '192x192', type: 'image/png' }, { src: `${B}/assets/brand/icon-512.png`, sizes: '512x512', type: 'image/png' }],
 }, null, 2));
 
+if (B) { const css = path.join(DIST, 'assets/css/main.css'); fs.writeFileSync(css, withBase(fs.readFileSync(css, 'utf8'))); }
+if (BUILD.preview) fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 console.log(`Built ${pages.length} pages, ${idx.length} search entries in ${Date.now() - t0} ms`);

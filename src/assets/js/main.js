@@ -151,6 +151,15 @@
       body.append('_wpcf7', String(CFG.formId || ''));
       body.append('_wpcf7_unit_tag', `wpcf7-f${CFG.formId || ''}-o1`);
       body.append('_wpcf7_locale', 'uk');
+      if (CFG.demo) {
+        // Preview build: never send real leads; show the success state with a demo note.
+        await new Promise((r) => setTimeout(r, 600));
+        const ok = $('.form-success p', form);
+        if (ok) ok.textContent = 'Це демо-версія сайту: заявку не надіслано. Для запису телефонуйте ' + (CFG.phone || '') + '.';
+        form.classList.add('is-sent'); form.reset();
+        btn.classList.remove('is-loading'); btn.disabled = false;
+        return;
+      }
       try {
         if (!CFG.formEndpoint) throw new Error('no-endpoint');
         const res = await fetch(CFG.formEndpoint, { method: 'POST', body, headers: { Accept: 'application/json' } });
@@ -356,7 +365,7 @@
   const normQ = (s) => s.toLowerCase().replace(/[ʼ'’`«»"]/g, '').replace(/\s+/g, ' ').trim();
   const loadIndex = async () => {
     if (index) return index;
-    const res = await fetch('/assets/search-index.json');
+    const res = await fetch((CFG.base || '') + '/assets/search-index.json');
     index = (await res.json()).map((x) => ({ ...x, n: normQ(`${x.t} ${x.s || ''} ${x.k2 || ''}`) }));
     return index;
   };
@@ -381,7 +390,7 @@
     scored.sort((a, b) => b[0] - a[0]);
     const top = scored.slice(0, 30).map((s) => s[1]);
     activeIdx = top.length ? 0 : -1;
-    sList.innerHTML = top.length ? top.map((x, i) => `<li><a href="${x.u}" class="${i === 0 ? 'is-active' : ''}"><span class="sr-icon">${iconSvg(ICON[x.k] || 'file-text')}</span><span><span class="sr-title">${hl(x.t, words)}</span>${x.s ? `<br><span class="sr-sub">${hl(x.s, words)}</span>` : ''}</span><span class="sr-kind">${KIND[x.k] || ''}</span></a></li>`).join('')
+    sList.innerHTML = top.length ? top.map((x, i) => `<li><a href="${(CFG.base || '') + x.u}" class="${i === 0 ? 'is-active' : ''}"><span class="sr-icon">${iconSvg(ICON[x.k] || 'file-text')}</span><span><span class="sr-title">${hl(x.t, words)}</span>${x.s ? `<br><span class="sr-sub">${hl(x.s, words)}</span>` : ''}</span><span class="sr-kind">${KIND[x.k] || ''}</span></a></li>`).join('')
       : `<li class="search-empty">Нічого не знайдено за запитом «${escHtml(sInput.value)}». Спробуйте інше формулювання або зателефонуйте: <a href="tel:${CFG.phoneHref}"><strong>${CFG.phone}</strong></a></li>`;
   };
   const openSearch = (q = '') => {

@@ -1,5 +1,5 @@
 // Layout + reusable components
-import { site, D, esc, strip, icon, img, googleIcon, telHref, doctorUrl, postUrl, fmtDate, fmtPrice, truncate, titleCaseName, capFirst, tidyTitle, plural, enhanceHtml } from './core.mjs';
+import { site, D, esc, strip, icon, img, googleIcon, telHref, doctorUrl, postUrl, fmtDate, fmtPrice, truncate, titleCaseName, capFirst, tidyTitle, plural, enhanceHtml, BUILD } from './core.mjs';
 
 export const ASSET = { css: '/assets/css/main.css', js: '/assets/js/main.js' };
 
@@ -73,6 +73,7 @@ const NAV = [
 ];
 
 const header = (active) => `
+${BUILD.preview ? '<div class="preview-bar" role="note">Попередній перегляд нового сайту «Біомед». Форми працюють у демо-режимі — заявки не надсилаються. Запис: <a href="' + telHref + '">' + esc(site.phone) + '</a></div>' : ''}
 <aside class="topbar" aria-label="Контакти та графік">
   <div class="container topbar__inner">
     <ul class="topbar__list">
@@ -279,6 +280,7 @@ export const layout = ({ title, desc, path, body, active = '', jsonld = [], ogIm
   const cfg = {
     formEndpoint: site.forms.endpoint, formId: site.forms.id, phone: site.phone, phoneHref: site.phoneHref,
     hours: site.hours.map(([, o, c]) => (o ? [o, c] : null)),
+    base: BUILD.base, demo: BUILD.preview,
   };
   return `<!doctype html>
 <html lang="uk">
@@ -288,7 +290,7 @@ export const layout = ({ title, desc, path, body, active = '', jsonld = [], ogIm
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canonical}">
-${noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
+${noindex || BUILD.preview ? '<meta name="robots" content="noindex, follow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
 <meta name="theme-color" content="#0d80c2">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:type" content="website">
@@ -306,7 +308,7 @@ ${noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robo
 <link rel="preload" href="/assets/fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${ASSET.css}">
 <script>document.documentElement.classList.add('js');window.BIOMED=${JSON.stringify(cfg)};</script>
-${site.gtm ? `<script>window.dataLayer=window.dataLayer||[];window.addEventListener('load',function(){setTimeout(function(){window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${site.gtm}';document.head.appendChild(s);},1500);});</script>` : ''}
+${site.gtm && !BUILD.preview ? `<script>window.dataLayer=window.dataLayer||[];window.addEventListener('load',function(){setTimeout(function(){window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${site.gtm}';document.head.appendChild(s);},1500);});</script>` : ''}
 ${head}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 </head>

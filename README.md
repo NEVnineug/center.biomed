@@ -48,6 +48,20 @@ npm run serve      # переглянути на http://localhost:8080
 npm run qa         # перевірити посилання та SEO-базу
 ```
 
+## Онлайн-перегляд (GitHub Pages)
+
+Демо-версія публікується автоматично після кожного push у гілку `claude/affectionate-darwin-mqlsc7`. Це робить workflow `.github/workflows/pages.yml`.
+
+Адреса: **https://nevnineug.github.io/center.biomed/**
+
+Демо збирається командою `npm run build:pages`. Вона додає до всіх посилань префікс `/center.biomed` і вмикає демо-режим:
+- жовта плашка «Попередній перегляд»;
+- `noindex` і `robots.txt` із забороною індексації, щоб пошуковики не конкурували зі справжнім сайтом;
+- Google Tag Manager вимкнено;
+- форми показують успіх, але **не надсилають** заявки в клініку.
+
+Якщо сторінка видає 404, відкрийте **Settings → Pages → Build and deployment → Source** і виберіть **GitHub Actions**. Потім перезапустіть workflow (вкладка Actions → «Deploy preview to GitHub Pages» → Run workflow).
+
 ## Форми запису
 
 Усі форми («Записатися», заявки, замовлення пакетів) надсилають дані на REST-ендпоінт Contact Form 7 чинного WordPress-сайту (форма `279`). Поля: `your-name`, `your-phone`, `your-message`. У повідомлення автоматично додається контекст: обрана послуга, лікар або пакет, а також сторінка, з якої надіслано заявку. Ендпоінт задається в `content/site.json` → `forms.endpoint`.

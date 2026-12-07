@@ -7,6 +7,9 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', f), 'utf8'));
 
 export const site = read('site.json');
+// Build flags: BASE_PATH=/center.biomed for a sub-path host (GitHub Pages), PREVIEW=1 for a demo build
+// (noindex, no analytics, forms don't send real requests).
+export const BUILD = { base: (process.env.BASE_PATH || '').replace(/\/$/, ''), preview: !!process.env.PREVIEW };
 export const D = {
   doctors: read('doctors.json'),
   prices: read('prices.json'),
