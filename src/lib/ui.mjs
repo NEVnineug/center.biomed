@@ -335,6 +335,8 @@ export const breadcrumbLd = (items) => ({
   itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], ...(it[1] ? { item: site.url + it[1] } : {}) })),
 });
 
+// Wide banner images keep (most of) their own proportions instead of being cropped to 16:11.
+const heroRatio = (media) => { const m = media.match(/width="(\d+)" height="(\d+)"/); if (!m) return ''; const r = m[1] / m[2]; return r > 1.6 ? ` style="aspect-ratio:${Math.min(r, 2.4).toFixed(3)}"` : ''; };
 export const pageHero = ({ crumbs, eyebrow, title, lead, actions = '', media = '', meta = '', narrow = false }) => `
 <section class="page-hero${media ? ' page-hero--image' : ''}">
   <div class="container page-hero__inner">
@@ -347,7 +349,7 @@ export const pageHero = ({ crumbs, eyebrow, title, lead, actions = '', media = '
         ${meta}
         ${actions ? `<div class="btn-row">${actions}</div>` : ''}
       </div>
-      ${media ? `<div class="page-hero__media reveal">${media}</div>` : ''}
+      ${media ? `<div class="page-hero__media reveal"${heroRatio(media)}>${media}</div>` : ''}
     </div>
   </div>
 </section>`;
