@@ -1,0 +1,140 @@
+{
+  "name": "Медичний центр «Біомед»",
+  "shortName": "Біомед",
+  "url": "https://center.biomed.lviv.ua",
+  "legal": "ТОВ «Медичний центр Біомед»",
+  "license": "Наказ МОЗ України про ліцензування діяльності з медичної практики від 05.11.2015 №728",
+  "phone": "0 800 302 445",
+  "phoneHref": "+380800302445",
+  "phoneNote": "Безкоштовно з усіх мобільних і стаціонарних операторів України",
+  "email": "med.center@biomed.lviv.ua",
+  "emailPartners": "biomed.marketing2022@gmail.com",
+  "emailHr": "hr.biomedcentr@gmail.com",
+  "district": "Сихівський район",
+  "addressShort": "м. Львів, вул. Драгана, 4Б та 9",
+  "branches": [
+    { "title": "Відділення на Драгана, 4–6", "address": "м. Львів, вул. Драгана, 4–6", "map": "https://maps.app.goo.gl/76ievcHTQs3qMZab6" },
+    { "title": "Відділення на Драгана, 9", "address": "м. Львів, вул. Драгана, 9", "map": "https://maps.app.goo.gl/bgk3fQp38k5Y4h757" }
+  ],
+  "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5152.106769811322!2d24.05661!3d49.785061!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae86621e9c43d%3A0x2b3695628a9e8912!2zQmlvbWVkINCc0LXQtNC40YfQvdC40Lkg0KbQtdC90YLRgA!5e0!3m2!1suk!2sua!4v1778234746877!5m2!1suk!2sua",
+  "geo": { "lat": 49.785061, "lng": 24.05661 },
+  "hoursNote": "на час воєнного стану",
+  "hours": [
+    ["пн", "08:00", "21:00"],
+    ["вт", "08:00", "21:00"],
+    ["ср", "08:00", "21:00"],
+    ["чт", "08:00", "21:00"],
+    ["пт", "08:00", "21:00"],
+    ["сб", "08:00", "18:00"],
+    ["нд", null, null]
+  ],
+  "hoursShort": "Пн–Пт 08:00–21:00 · Сб 08:00–18:00 · Нд вихідний",
+  "social": {
+    "facebook": "https://facebook.com/biomed.center",
+    "instagram": "https://www.instagram.com/lviv_biomed"
+  },
+  "experienceYears": 30,
+  "forms": {
+    "endpoint": "https://center.biomed.lviv.ua/wp-json/contact-form-7/v1/contact-forms/279/feedback",
+    "id": 279
+  },
+  "declarationForm": "https://docs.google.com/forms/d/1zVYMSjCPSuft_5ZXjgKaTYvHTf43t8pLhRxEDvYb084/viewform",
+  "gtm": "GTM-5QP5V7X",
+  "symptomWidget": {
+    "script": "https://widget-v2n.mark.health/widget/mark-widget.js",
+    "appId": "axw5EcqNwFeJpUVEJCzssB0X0v7i9A",
+    "companyId": "b9c26672-fd73-407f-83f8-c24254fb2804"
+  },
+
+  "directions": [
+    { "id": "hinekolohiia", "title": "Гінекологія", "icon": "flower-2", "desc": "Консультації гінеколога, кольпоскопія, ведення вагітності",
+      "links": [
+        ["Консультація гінеколога", "/poslugi/hinekolohiia/"],
+        ["Медикаментозне переривання вагітності", "/hinekolohiya/"],
+        ["Кольпоскопія", "/poslugi/kolposkopiia/"],
+        ["Ведення вагітності", "/poslugi/vedennia-vahitnosti/"],
+        ["Внутрішньоматкова спіраль", "/poslugi/vstanovlennia-ta-vydalennia-vnutrishnomatkovoi-spirali/"]
+      ]},
+    { "id": "hastroenterolohiia", "title": "Гастроентерологія", "icon": "pill", "desc": "Діагностика ШКТ, гастро- та колоноскопія з медикаментозним сном",
+      "links": [
+        ["Консультація гастроентеролога", "/poslugi/hastroenterolohiia/"],
+        ["Гастроскопія (ФЕГДС)", "/poslugi/hastroskopiia-fehds/"],
+        ["Колоноскопія", "/poslugi/kolonoskopiia/"]
+      ]},
+    { "id": "kardiolohiia", "title": "Кардіологія", "icon": "heart-pulse", "desc": "Профілактика та лікування захворювань серця і судин",
+      "links": [
+        ["Консультація кардіолога", "/poslugi/kardiolohiia/"],
+        ["УЗД серця (ехокардіографія)", "/poslugi/uzd-sertsia-ekhokardiohrafiia/"]
+      ]},
+    { "id": "nevrolohiia", "title": "Неврологія", "icon": "brain", "desc": "Дорослий та дитячий невролог, лікування нервової системи",
+      "links": [
+        ["Консультація невролога", "/poslugi/nevrolohiia/"],
+        ["Консультація дитячого невролога", "/dytyachyy-nevroloh/"]
+      ]},
+    { "id": "psykhiatriia", "title": "Психіатрія та психотерапія", "icon": "brain-circuit", "desc": "Психічне здоров’я дорослих, дітей і підлітків",
+      "links": [
+        ["Консультація психіатра", "/poslugi/psykhiatriia/"],
+        ["Консультація психотерапевта", "/poslugi/konsultatsiia-psykhoterapevta/"],
+        ["Консультація психолога", "/konsultatsiia-psykholoha/"]
+      ]},
+    { "id": "endokrynolohiia", "title": "Ендокринологія", "icon": "droplet", "desc": "Щитоподібна залоза, гормональні порушення, діабет",
+      "links": [["Консультація ендокринолога", "/poslugi/endokrenolohiia/"]]},
+    { "id": "urolohiia", "title": "Урологія", "icon": "shield-plus", "desc": "Діагностика та лікування сечостатевої системи",
+      "links": [["Консультація уролога", "/poslugi/konsultatsiia-uroloha/"]]},
+    { "id": "otolarynholohiia", "title": "Оториноларингологія", "icon": "ear", "desc": "Захворювання вуха, горла та носа (ЛОР)",
+      "links": [["Консультація оториноларинголога", "/poslugi/otolarynholohiia/"]]},
+    { "id": "pulmonolohiia", "title": "Пульмонологія", "icon": "wind", "desc": "Захворювання органів дихання, спірографія",
+      "links": [["Консультація пульмонолога", "/poslugi/pulmunolohiia/"]]},
+    { "id": "revmatolohiia", "title": "Ревматологія", "icon": "hand", "desc": "Захворювання суглобів і сполучної тканини",
+      "links": [["Консультація ревматолога", "/poslugi/revmatolohiia/"]]},
+    { "id": "ortopediia", "title": "Ортопедія та травматологія", "icon": "bone", "desc": "Опорно-руховий апарат, травми, біль у суглобах",
+      "links": [["Консультація ортопеда-травматолога", "/ortopediia-ta-travmatolohiia/"]]},
+    { "id": "khirurhiia", "title": "Хірургія", "icon": "scissors", "desc": "Мініінвазивні хірургічні втручання",
+      "links": [["Консультація хірурга", "/khirurhiia/"]]},
+    { "id": "flebolohiia", "title": "Флебологія", "icon": "activity", "desc": "Здоров’я вен та судин",
+      "links": [["Здоров’я вен та судин", "/poslugi/zdorov-ia-ven-ta-sudyn-razom-iz-biomed/"]]},
+    { "id": "terapiia", "title": "Терапія", "icon": "stethoscope", "desc": "Комплексне лікування з урахуванням особливостей пацієнта",
+      "links": [["Консультація терапевта", "/terapiya/"]]},
+    { "id": "simeyna", "title": "Сімейна медицина", "icon": "users", "desc": "Декларації з НСЗУ та безоплатна первинна допомога",
+      "links": [["Декларація з сімейним лікарем", "/simeyna-medytsyna-u-biomed/"]]},
+    { "id": "vaktsynatsiia", "title": "Вакцинація", "icon": "syringe", "desc": "Календарні щеплення та сезонні вакцини",
+      "links": [["Вакцинація у «Біомед»", "/vaktsynatsiia-u-biomed/"]]},
+    { "id": "informatsiyna", "title": "Інформаційна медицина", "icon": "sparkles", "desc": "Сучасний підхід до повної діагностики організму",
+      "links": [["Інформаційна медицина", "/informatsiyna-medytsyna/"]]}
+  ],
+
+  "diagnostics": [
+    { "title": "Ультразвукова діагностика", "icon": "scan-line", "href": "/poslugi/uzd/",
+      "links": [
+        ["УЗД органів черевної порожнини", "/poslugi/uzd-orhaniv-cherevnoi-porozhnyny/"],
+        ["УЗД щитовидної залози", "/poslugi/uzd-shchytovydnoi-zalozy/"],
+        ["УЗД серця (ехокардіографія)", "/poslugi/uzd-sertsia-ekhokardiohrafiia/"],
+        ["Доплерографія судин голови та шиї", "/poslugi/doplerohrafiia-uzd-sudyn-holovy-ta-shyi/"],
+        ["УЗД судин верхніх та нижніх кінцівок", "/poslugi/uzd-sudyn-kintsivok/"],
+        ["УЗД нирок і сечового міхура", "/poslugi/uzd-nyrok-i-sechovoho-mikhura/"],
+        ["УЗД жіночих статевих органів", "/poslugi/uzd-zhinochykh-statevykh-orhaniv/"],
+        ["УЗД вагітних", "/poslugi/uzd-vahitnykh/"],
+        ["УЗД печінки", "/poslugi/uzd-pechinky/"],
+        ["УЗД простати", "/poslugi/uzd-prostaty/"],
+        ["УЗД кульшових суглобів", "/poslugi/uzd-kulshovykh-suhlobiv/"],
+        ["Еластографія", "/poslugi/elastohrafiia/"],
+        ["Нейросонографія", "/poslugi/neyrosonohrafiia/"]
+      ]},
+    { "title": "Ендоскопія", "icon": "scan-eye", "href": "/poslugi/hastroskopiia-fehds/",
+      "links": [
+        ["Гастроскопія (ФЕГДС)", "/poslugi/hastroskopiia-fehds/"],
+        ["Колоноскопія", "/poslugi/kolonoskopiia/"]
+      ]},
+    { "title": "Лабораторна діагностика", "icon": "flask-conical", "href": "/poslugi/laboratorna-diahnostyka/", "links": [] },
+    { "title": "Функціональна та інші методи", "icon": "activity", "href": "/poslugi/diahnostyka/",
+      "links": [
+        ["Електрокардіографія (ЕКГ)", "/poslugi/diahnostyka/#ekg"],
+        ["Спірографія", "/poslugi/diahnostyka/#spirohrafiia"],
+        ["Енцефалограма (ЕЕГ)", "/poslugi/diahnostyka/#eeh"],
+        ["Кольпоскопія", "/poslugi/kolposkopiia/"],
+        ["Сегментарна діагностика", "/poslugi/diahnostyka/#sehmentarna"],
+        ["Швейцарська діагностика ЕРІ", "/poslugi/diahnostyka/#eri"],
+        ["Діагностика по Фолю", "/poslugi/diahnostyka/#fol"]
+      ]}
+  ]
+}

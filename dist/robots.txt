@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://center.biomed.lviv.ua/sitemap.xml

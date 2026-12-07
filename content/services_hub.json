@@ -1,0 +1,137 @@
+{
+ "meta_title": "Послуги - Медичний центр \"Біомед\"",
+ "meta_desc": "Послуги медичного центру \"Біомед\" у Львові - комплексна діагностика, консультації лікарів і турбота про ваше здоров’я. Запишіться на прийом вже сьогодні.",
+ "items": [
+  {
+   "href": "/konsultatsiia-psykholoha/",
+   "name": "Психологія",
+   "desc": "",
+   "image": "/assets/img/psyhiatr-e6207b.webp"
+  },
+  {
+   "href": "/poslugi/uzd/",
+   "name": "УЗД",
+   "desc": "",
+   "image": "/assets/img/6-1a4520.webp"
+  },
+  {
+   "href": "/khirurhiia/",
+   "name": "Хірургія",
+   "desc": "",
+   "image": "/assets/img/foto-na-sayt-min-92cc3e.webp"
+  },
+  {
+   "href": "/poslugi/hinekolohiia/",
+   "name": "Гінекологія",
+   "desc": "",
+   "image": "/assets/img/zdorovia-zhinky-4-min-10bfa6.webp"
+  },
+  {
+   "href": "/poslugi/otolarynholohiia/",
+   "name": "Отоларингологія",
+   "desc": "",
+   "image": "/assets/img/foto-na-sayt-min-dacac5.webp"
+  },
+  {
+   "href": "/poslugi/psykhiatriia/",
+   "name": "Психіатрія",
+   "desc": "",
+   "image": "/assets/img/17-2d4b60.webp"
+  },
+  {
+   "href": "/poslugi/nevrolohiia/",
+   "name": "Неврологія",
+   "desc": "",
+   "image": "/assets/img/zdorovia-cholovika-2-min-bcaca0.webp"
+  },
+  {
+   "href": "/poslugi/kardiolohiia/",
+   "name": "Кардіологія",
+   "desc": "",
+   "image": "/assets/img/zdorove-sertse-2-min-880e29.webp"
+  },
+  {
+   "href": "/poslugi/endokrenolohiia/",
+   "name": "Ендокринологія",
+   "desc": "",
+   "image": "/assets/img/shchytopodibna-zaloza-2-4da78b.webp"
+  }
+ ],
+ "others": [
+  {
+   "href": "/konsultatsiia-psykholoha/",
+   "name": "Психологія",
+   "image": "/assets/img/psyhiatr-e6207b.webp"
+  },
+  {
+   "href": "/poslugi/uzd/",
+   "name": "УЗД",
+   "image": "/assets/img/6-1a4520.webp"
+  },
+  {
+   "href": "/khirurhiia/",
+   "name": "Хірургія",
+   "image": "/assets/img/foto-na-sayt-min-92cc3e.webp"
+  },
+  {
+   "href": "/poslugi/hinekolohiia/",
+   "name": "Гінекологія",
+   "image": "/assets/img/zdorovia-zhinky-4-min-10bfa6.webp"
+  },
+  {
+   "href": "/poslugi/otolarynholohiia/",
+   "name": "Отоларингологія",
+   "image": "/assets/img/foto-na-sayt-min-dacac5.webp"
+  },
+  {
+   "href": "/poslugi/psykhiatriia/",
+   "name": "Психіатрія",
+   "image": "/assets/img/17-2d4b60.webp"
+  },
+  {
+   "href": "/poslugi/nevrolohiia/",
+   "name": "Неврологія",
+   "image": "/assets/img/zdorovia-cholovika-2-min-bcaca0.webp"
+  },
+  {
+   "href": "/poslugi/kardiolohiia/",
+   "name": "Кардіологія",
+   "image": "/assets/img/zdorove-sertse-2-min-880e29.webp"
+  },
+  {
+   "href": "/poslugi/endokrenolohiia/",
+   "name": "Ендокринологія",
+   "image": "/assets/img/shchytopodibna-zaloza-2-4da78b.webp"
+  },
+  {
+   "href": "/simeyna-medytsyna-u-biomed/",
+   "name": "Сімейна медицина",
+   "image": "/assets/img/znimok-ekrana-2024-02-07-o-19-41-12-629666.webp"
+  },
+  {
+   "href": "/dytyachyy-nevroloh/",
+   "name": "Дитяча неврологія",
+   "image": "/assets/img/maliuk-do-1-roku-2-min-19e57b.webp"
+  },
+  {
+   "href": "/poslugi/hastroenterolohiia/",
+   "name": "Гастроентерологія",
+   "image": "/assets/img/komfort-u-zhyvoti-min-0e3466.webp"
+  },
+  {
+   "href": "/poslugi/konsultatsiia-uroloha/",
+   "name": "Урологія",
+   "image": "/assets/img/zdorovia-cholovika-5-min-6b56ec.webp"
+  },
+  {
+   "href": "/poslugi/laboratorna-diahnostyka/",
+   "name": "Лабораторна діагностика",
+   "image": "/assets/img/20-dfb909.webp"
+  },
+  {
+   "href": "/ortopediia-ta-travmatolohiia/",
+   "name": "Ортопедія та травматологія",
+   "image": "/assets/img/foto-na-sayt-b5c690.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "biomed-center-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Медичний центр «Біомед» — новий сайт (статична генерація)",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "node tools/serve.mjs dist 8080",
+    "qa": "node tools/qa/check.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "^5.1.0",
+    "@fontsource-variable/onest": "^5.1.0",
+    "lucide-static": "^0.460.0"
+  }
+}

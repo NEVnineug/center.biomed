@@ -1,0 +1,947 @@
+{
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Dyzayn-bez-nazvy-2-1.png": {
+  "path": "/assets/img/dyzayn-bez-nazvy-2-1-be837c.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Dyzayn-bez-nazvy-2-1.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Dyzayn-bez-nazvy-1.png": {
+  "path": "/assets/img/dyzayn-bez-nazvy-1-98a7e6.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Dyzayn-bez-nazvy-1.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/19.png": {
+  "path": "/assets/img/19-91082f.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/19.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/9DB7A1B3-8DD4-4E9B-9B3C-52846AA35047.png": {
+  "path": "/assets/img/9db7a1b3-8dd4-4e9b-9b3c-52846aa35047-631085.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/9DB7A1B3-8DD4-4E9B-9B3C-52846AA35047.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/3-min.png": {
+  "path": "/assets/img/3-min-bbfb24.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/3-min.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/8DD5AD8C-5002-4FFD-A968-E69E66451A2A.png": {
+  "path": "/assets/img/8dd5ad8c-5002-4ffd-a968-e69e66451a2a-1c1a19.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/8DD5AD8C-5002-4FFD-A968-E69E66451A2A.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/934BF5A5-F933-4B4C-9E0A-09772E8E1A5B.png": {
+  "path": "/assets/img/934bf5a5-f933-4b4c-9e0a-09772e8e1a5b-914d2e.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/934BF5A5-F933-4B4C-9E0A-09772E8E1A5B.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Dyzayn-bez-nazvy-2.png": {
+  "path": "/assets/img/dyzayn-bez-nazvy-2-761c53.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Dyzayn-bez-nazvy-2.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/25.png": {
+  "path": "/assets/img/25-a9b279.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/25.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/642C8F39-F1D4-4765-A47D-183230B3EDDB-min.png": {
+  "path": "/assets/img/642c8f39-f1d4-4765-a47d-183230b3eddb-min-f1bc72.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/642C8F39-F1D4-4765-A47D-183230B3EDDB-min.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/07/2.png": {
+  "path": "/assets/img/2-4d5a5b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/07/2.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Dyzayn-bez-nazvy-2-1.png": {
+  "path": "/assets/img/dyzayn-bez-nazvy-2-1-9e3beb.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Dyzayn-bez-nazvy-2-1.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Dyzayn-bez-nazvy-3-1.png": {
+  "path": "/assets/img/dyzayn-bez-nazvy-3-1-60775d.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Dyzayn-bez-nazvy-3-1.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/2-min.png": {
+  "path": "/assets/img/2-min-b6f072.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/2-min.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/1-min.png": {
+  "path": "/assets/img/1-min-b9dd84.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/1-min.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/12/3.png": {
+  "path": "/assets/img/3-fd4482.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/12/3.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/11/Biomed-Posts.png": {
+  "path": "/assets/img/biomed-posts-882731.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/11/Biomed-Posts.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/02/1099999.png": {
+  "path": "/assets/img/1099999-181710.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/02/1099999.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/04/Biomed-Posts.png": {
+  "path": "/assets/img/biomed-posts-7a8b99.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/04/Biomed-Posts.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/111.png": {
+  "path": "/assets/img/111-a29a73.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/111.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/Martynek-.png": {
+  "path": "/assets/img/martynek-e12f60.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/Martynek-.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/13.png": {
+  "path": "/assets/img/13-ebf44b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/13.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/12.png": {
+  "path": "/assets/img/12-fd5164.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/12.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/11/13.png": {
+  "path": "/assets/img/13-bf2765.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/11/13.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/01/1.png": {
+  "path": "/assets/img/1-c2a0ed.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/01/1.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/05/endokrenoloh-min.png": {
+  "path": "/assets/img/endokrenoloh-min-c27cac.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/05/endokrenoloh-min.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/05/5.png": {
+  "path": "/assets/img/5-5cd32a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/05/5.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/05/4.png": {
+  "path": "/assets/img/4-454b5c.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/05/4.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/06/chernova.png": {
+  "path": "/assets/img/chernova-b39aca.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/06/chernova.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/07/uroloh-min.png": {
+  "path": "/assets/img/uroloh-min-78367e.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/07/uroloh-min.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/04/Foto-pratsivnykiv-na-sayt-1.png": {
+  "path": "/assets/img/foto-pratsivnykiv-na-sayt-1-d6d83a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/04/Foto-pratsivnykiv-na-sayt-1.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/05/oftalmoloh-.png": {
+  "path": "/assets/img/oftalmoloh-05024a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/05/oftalmoloh-.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/121.png": {
+  "path": "/assets/img/121-631295.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/121.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/vapro.png": {
+  "path": "/assets/img/vapro-327dc2.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/vapro.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/yt.png": {
+  "path": "/assets/img/yt-f25ed0.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/yt.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/lor-nova-.png": {
+  "path": "/assets/img/lor-nova-5fdfad.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/lor-nova-.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/khalaniia-500.jpg": {
+  "path": "/assets/img/khalaniia-500-c295b2.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/khalaniia-500.jpg",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/fizar-500.jpg": {
+  "path": "/assets/img/fizar-500-5f0f2a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/fizar-500.jpg",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/dubnevych-500.jpg": {
+  "path": "/assets/img/dubnevych-500-5d0249.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/dubnevych-500.jpg",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/revmatoloh-.png": {
+  "path": "/assets/img/revmatoloh-109317.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/revmatoloh-.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/2.png": {
+  "path": "/assets/img/2-0c090b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/2.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/1.png": {
+  "path": "/assets/img/1-802100.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/1.png",
+  "kind": "doctor"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorovia-cholovika-5-min.png": {
+  "path": "/assets/img/zdorovia-cholovika-5-min-6b56ec.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorovia-cholovika-5-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/zdorovia-zhinky-min.png": {
+  "path": "/assets/img/zdorovia-zhinky-min-fda1aa.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/zdorovia-zhinky-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/shchytopodibna-zaloza.jpg": {
+  "path": "/assets/img/shchytopodibna-zaloza-4bce28.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/shchytopodibna-zaloza.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/uzd-verchnih-sudyn.webp": {
+  "path": "/assets/img/uzd-verchnih-sudyn-dfee0d.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/uzd-verchnih-sudyn.webp",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_5976-1.webp": {
+  "path": "/assets/img/img-5976-1-7305e1.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_5976-1.webp",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/psykhoterapevt.webp": {
+  "path": "/assets/img/psykhoterapevt-9ed561.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/psykhoterapevt.webp",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorovi-leheni-2-min.png": {
+  "path": "/assets/img/zdorovi-leheni-2-min-4ef200.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorovi-leheni-2-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/07/kolonoskopiia-1.webp": {
+  "path": "/assets/img/kolonoskopiia-1-96ebad.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/07/kolonoskopiia-1.webp",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorove-sertse-min.png": {
+  "path": "/assets/img/zdorove-sertse-min-21fad4.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorove-sertse-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/urolohichnyy.png": {
+  "path": "/assets/img/urolohichnyy-67fb28.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/urolohichnyy.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/05/3.png": {
+  "path": "/assets/img/3-e7295a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/05/3.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/05/2.png": {
+  "path": "/assets/img/2-dd5376.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/05/2.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/05/1.png": {
+  "path": "/assets/img/1-c8a416.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/05/1.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/komfort-u-zhyvoti-3-min.png": {
+  "path": "/assets/img/komfort-u-zhyvoti-3-min-0b2d7d.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/komfort-u-zhyvoti-3-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/komfort-u-zhyvoti-2-min.png": {
+  "path": "/assets/img/komfort-u-zhyvoti-2-min-0ee9c0.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/komfort-u-zhyvoti-2-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/maliuk-do-1-roku-3-min.png": {
+  "path": "/assets/img/maliuk-do-1-roku-3-min-7c9e0c.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/maliuk-do-1-roku-3-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/maliuk-do-1-roku-min.png": {
+  "path": "/assets/img/maliuk-do-1-roku-min-dae814.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/maliuk-do-1-roku-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/zdorovia-zhinky-2-min.png": {
+  "path": "/assets/img/zdorovia-zhinky-2-min-1eac44.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/zdorovia-zhinky-2-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/13.jpg": {
+  "path": "/assets/img/13-451249.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/13.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/21.jpg": {
+  "path": "/assets/img/21-11b990.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/21.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/15.jpg": {
+  "path": "/assets/img/15-1c48fb.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/15.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/20.jpg": {
+  "path": "/assets/img/20-dfb909.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/20.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/14.jpg": {
+  "path": "/assets/img/14-5cf83d.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/14.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/17.jpg": {
+  "path": "/assets/img/17-2d4b60.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/17.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/18.jpg": {
+  "path": "/assets/img/18-ee2224.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/18.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/23.jpg": {
+  "path": "/assets/img/23-61a8ba.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/23.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Dyzayn-bez-nazvy-2-min.jpg": {
+  "path": "/assets/img/dyzayn-bez-nazvy-2-min-36e539.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Dyzayn-bez-nazvy-2-min.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/4-min.png": {
+  "path": "/assets/img/4-min-2d5d24.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/4-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/24.jpg": {
+  "path": "/assets/img/24-f36644.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/24.jpg",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/5-min.png": {
+  "path": "/assets/img/5-min-e88ebe.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/5-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/3-min.png": {
+  "path": "/assets/img/3-min-f60dcf.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/3-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/2-min.png": {
+  "path": "/assets/img/2-min-f3be99.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/2-min.png",
+  "kind": "package"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-sudyn.webp": {
+  "path": "/assets/img/uzd-sudyn-11364a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-sudyn.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/elastogragia.webp": {
+  "path": "/assets/img/elastogragia-e46f6e.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/elastogragia.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/Endokrynolohiia-.webp": {
+  "path": "/assets/img/endokrynolohiia-091c5c.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/Endokrynolohiia-.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/05/82718E43-E6B5-4FB9-A7BA-602C5595-1.webp": {
+  "path": "/assets/img/82718e43-e6b5-4fb9-a7ba-602c5595-1-f9ded3.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/05/82718E43-E6B5-4FB9-A7BA-602C5595-1.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Znimok-ekrana-2023-06-02-o-18.03.14-min.png": {
+  "path": "/assets/img/znimok-ekrana-2023-06-02-o-18-03-14-min-0cb1a2.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Znimok-ekrana-2023-06-02-o-18.03.14-min.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_6838.webp": {
+  "path": "/assets/img/img-6838-14b0ae.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_6838.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_6837.webp": {
+  "path": "/assets/img/img-6837-524ef7.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_6837.webp",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/05/256A321D-036F-4DA2-85AD-159B8A31.webp": {
+  "path": "/assets/img/256a321d-036f-4da2-85ad-159b8a31-85b369.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/05/256A321D-036F-4DA2-85AD-159B8A31.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Znimok-ekrana-2023-06-02-o-17.57.21-min.png": {
+  "path": "/assets/img/znimok-ekrana-2023-06-02-o-17-57-21-min-4bdc3a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Znimok-ekrana-2023-06-02-o-17.57.21-min.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/kardiolog.webp": {
+  "path": "/assets/img/kardiolog-420627.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/kardiolog.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/07/Kolonoskopiia-2.webp": {
+  "path": "/assets/img/kolonoskopiia-2-eb5f87.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/07/Kolonoskopiia-2.webp",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_5975.webp": {
+  "path": "/assets/img/img-5975-fd828f.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_5975.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/08/uro-.png": {
+  "path": "/assets/img/uro-8ebb02.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/08/uro-.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/Nevroloh-.webp": {
+  "path": "/assets/img/nevroloh-252850.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/Nevroloh-.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/neirosonograf.webp": {
+  "path": "/assets/img/neirosonograf-e75620.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/neirosonograf.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Znimok-ekrana-2023-06-02-o-18.12.10.png": {
+  "path": "/assets/img/znimok-ekrana-2023-06-02-o-18-12-10-04ae24.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Znimok-ekrana-2023-06-02-o-18.12.10.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/psyhiatr.webp": {
+  "path": "/assets/img/psyhiatr-e6207b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/psyhiatr.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Znimok-ekrana-2023-06-02-o-22.10.17.png": {
+  "path": "/assets/img/znimok-ekrana-2023-06-02-o-22-10-17-33c881.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Znimok-ekrana-2023-06-02-o-22.10.17.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/act1.png": {
+  "path": "/assets/img/act1-790131.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/act1.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/07/uzi.jpeg": {
+  "path": "/assets/img/uzi-a9b560.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/07/uzi.jpeg",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/kulshovi-sugloby.webp": {
+  "path": "/assets/img/kulshovi-sugloby-217577.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/kulshovi-sugloby.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/image2.webp": {
+  "path": "/assets/img/image2-7458e7.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/image2.webp",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-michura.webp": {
+  "path": "/assets/img/uzd-michura-3ecf84.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-michura.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-organiv.webp": {
+  "path": "/assets/img/uzd-organiv-3ef806.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-organiv.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-pechinku.webp": {
+  "path": "/assets/img/uzd-pechinku-7b5d6c.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-pechinku.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/uzd-prostatu.webp": {
+  "path": "/assets/img/uzd-prostatu-634fa5.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/uzd-prostatu.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-sercia.webp": {
+  "path": "/assets/img/uzd-sercia-4ceb76.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-sercia.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/uzd-zalozu.webp": {
+  "path": "/assets/img/uzd-zalozu-1db01d.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/10/uzd-zalozu.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-vagitnuh.webp": {
+  "path": "/assets/img/uzd-vagitnuh-44e1fd.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-vagitnuh.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/IMG_5979.webp": {
+  "path": "/assets/img/img-5979-ab1e98.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/IMG_5979.webp",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-ziinku.webp": {
+  "path": "/assets/img/uzd-ziinku-c036e1.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/09/uzd-ziinku.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_5978.webp": {
+  "path": "/assets/img/img-5978-c9fc68.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_5978.webp",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_6834-1.webp": {
+  "path": "/assets/img/img-6834-1-b06cf9.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_6834-1.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_6833.webp": {
+  "path": "/assets/img/img-6833-5024b3.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_6833.webp",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/05/sklero.png": {
+  "path": "/assets/img/sklero-7bf558.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/05/sklero.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/kruhle.png": {
+  "path": "/assets/img/kruhle-8b098f.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/kruhle.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_5964.webp": {
+  "path": "/assets/img/img-5964-7cd9df.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/06/IMG_5964.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/01-2-1-38v9fzjrbl7gkuo1b9vegw-1.png": {
+  "path": "/assets/img/01-2-1-38v9fzjrbl7gkuo1b9vegw-1-5e2c2b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/01-2-1-38v9fzjrbl7gkuo1b9vegw-1.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/arrlft.png": {
+  "path": "/assets/img/arrlft-7db155.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/arrlft.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/mobarlft.png": {
+  "path": "/assets/img/mobarlft-e3c0fd.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/mobarlft.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/slide1.png": {
+  "path": "/assets/img/slide1-959c79.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/slide1.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/mobarrght.png": {
+  "path": "/assets/img/mobarrght-3ae7ea.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/mobarrght.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/slide2.png": {
+  "path": "/assets/img/slide2-da2d3d.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/slide2.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/slide3.png": {
+  "path": "/assets/img/slide3-e01ac8.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/slide3.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/arrrght.png": {
+  "path": "/assets/img/arrrght-6eb23b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/arrrght.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/12/sayt.png": {
+  "path": "/assets/img/sayt-5a5364.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/12/sayt.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/IMAGE-2023-06-01-001932-e1685637102232.jpg": {
+  "path": "/assets/img/image-2023-06-01-001932-e1685637102232-1f840d.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/IMAGE-2023-06-01-001932-e1685637102232.jpg",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/11/vaktsyna-.png": {
+  "path": "/assets/img/vaktsyna-0be975.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/11/vaktsyna-.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/08/khir.png": {
+  "path": "/assets/img/khir-704931.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/08/khir.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/image-1.png": {
+  "path": "/assets/img/image-1-056be8.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/image-1.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/08/Foto-na-sayt-min.png": {
+  "path": "/assets/img/foto-na-sayt-min-edf412.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/08/Foto-na-sayt-min.png",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/thyroid-gland-anatomical-poster-doctor-endocrinologist-clinic-vector-illustration_206049-2211-768x388-1.jpg": {
+  "path": "/assets/img/thyroid-gland-anatomical-poster-doctor-e-585ad0.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/thyroid-gland-anatomical-poster-doctor-endocrinologist-clinic-vector-illustration_206049-2211-768x388-1.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/07/zhovch-min.jpg": {
+  "path": "/assets/img/zhovch-min-8fec5a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/07/zhovch-min.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/07/kamni-min.jpg": {
+  "path": "/assets/img/kamni-min-79a0fa.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/07/kamni-min.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/06/endo-stattia-min.png": {
+  "path": "/assets/img/endo-stattia-min-0ad538.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/06/endo-stattia-min.png",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/06/alko-1-1.jpg": {
+  "path": "/assets/img/alko-1-1-1ea7c9.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/06/alko-1-1.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/06/estet-min.png": {
+  "path": "/assets/img/estet-min-9e951e.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/06/estet-min.png",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/05/Depresiia-2.jpg": {
+  "path": "/assets/img/depresiia-2-f3bbfe.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/05/Depresiia-2.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/Foto-na-sayt-min.png": {
+  "path": "/assets/img/foto-na-sayt-min-fb38e9.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/09/Foto-na-sayt-min.png",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/BDE85F8E-94E0-4294-B2BF-1C79ABEAD622.jpg": {
+  "path": "/assets/img/bde85f8e-94e0-4294-b2bf-1c79abead622-8c3713.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/BDE85F8E-94E0-4294-B2BF-1C79ABEAD622.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/09/Foto-na-sayt-2.jpg": {
+  "path": "/assets/img/foto-na-sayt-2-342680.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/09/Foto-na-sayt-2.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/dep6.jpg": {
+  "path": "/assets/img/dep6-1a001e.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/dep6.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/07/Foto-na-sayt-.jpg": {
+  "path": "/assets/img/foto-na-sayt-041a8a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/07/Foto-na-sayt-.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/07/Foto-na-sayt-.png": {
+  "path": "/assets/img/foto-na-sayt-0f1229.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/07/Foto-na-sayt-.png",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-01_10-43-58-1.jpg": {
+  "path": "/assets/img/photo-2023-06-01-10-43-58-1-cc82b2.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-01_10-43-58-1.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/DSC_1276-scaled.jpg": {
+  "path": "/assets/img/dsc-1276-scaled-5eaa48.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/DSC_1276-scaled.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Screenshot_40.png": {
+  "path": "/assets/img/screenshot-40-1cb7b3.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Screenshot_40.png",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-01_10-44-02.jpg": {
+  "path": "/assets/img/photo-2023-06-01-10-44-02-b59fc3.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-01_10-44-02.jpg",
+  "kind": "post"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/image.png": {
+  "path": "/assets/img/image-1963c3.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/11/image.png",
+  "kind": "promo"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/about2.png": {
+  "path": "/assets/img/about2-d91e4a.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/about2.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/04/biomed-thyroid-ultrasound-promo-photo-1920x1080-1.jpg": {
+  "path": "/assets/img/biomed-thyroid-ultrasound-promo-photo-19-b2ae10.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/04/biomed-thyroid-ultrasound-promo-photo-1920x1080-1.jpg",
+  "kind": "promo"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/6.jpg": {
+  "path": "/assets/img/6-1a4520.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/6.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2025/08/Foto-na-sayt-min.jpg": {
+  "path": "/assets/img/foto-na-sayt-min-92cc3e.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2025/08/Foto-na-sayt-min.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/zdorovia-zhinky-4-min.png": {
+  "path": "/assets/img/zdorovia-zhinky-4-min-10bfa6.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/zdorovia-zhinky-4-min.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Foto-na-sayt-min.png": {
+  "path": "/assets/img/foto-na-sayt-min-dacac5.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Foto-na-sayt-min.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorovia-cholovika-2-min.png": {
+  "path": "/assets/img/zdorovia-cholovika-2-min-bcaca0.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorovia-cholovika-2-min.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorove-sertse-2-min.png": {
+  "path": "/assets/img/zdorove-sertse-2-min-880e29.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/Zdorove-sertse-2-min.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/shchytopodibna-zaloza-2.jpg": {
+  "path": "/assets/img/shchytopodibna-zaloza-2-4da78b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/shchytopodibna-zaloza-2.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Znimok-ekrana-2024-02-07-o-19.41.12.png": {
+  "path": "/assets/img/znimok-ekrana-2024-02-07-o-19-41-12-629666.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Znimok-ekrana-2024-02-07-o-19.41.12.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/maliuk-do-1-roku-2-min.png": {
+  "path": "/assets/img/maliuk-do-1-roku-2-min-19e57b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/maliuk-do-1-roku-2-min.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/komfort-u-zhyvoti-min.png": {
+  "path": "/assets/img/komfort-u-zhyvoti-min-0e3466.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/komfort-u-zhyvoti-min.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/08/Foto-na-sayt-.jpg": {
+  "path": "/assets/img/foto-na-sayt-b5c690.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/08/Foto-na-sayt-.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Screenshot_1.png": {
+  "path": "/assets/img/screenshot-1-d7c7e0.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Screenshot_1.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/iconit8.png": {
+  "path": "/assets/img/iconit8-96a521.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/iconit8.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/iconit18.png": {
+  "path": "/assets/img/iconit18-9aac4e.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/iconit18.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/iconbit23.png": {
+  "path": "/assets/img/iconbit23-ab0293.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/iconbit23.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-03_23-17-30.jpg": {
+  "path": "/assets/img/photo-2023-06-03-23-17-30-575cdd.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-03_23-17-30.jpg",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Znimok-ekrana-2023-05-31-o-18.03.59.png": {
+  "path": "/assets/img/znimok-ekrana-2023-05-31-o-18-03-59-73c827.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/Znimok-ekrana-2023-05-31-o-18.03.59.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/IMG_0876-768x512-1.jpg": {
+  "path": "/assets/img/img-0876-768x512-1-985fb7.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/IMG_0876-768x512-1.jpg",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-03_23-17-41.jpg": {
+  "path": "/assets/img/photo-2023-06-03-23-17-41-60f161.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-03_23-17-41.jpg",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/ekspres-segmentarna-diagnostika-organizmu_5b8d16ee9a282.png": {
+  "path": "/assets/img/ekspres-segmentarna-diagnostika-organizm-8b2438.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/ekspres-segmentarna-diagnostika-organizmu_5b8d16ee9a282.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/eri.jpg": {
+  "path": "/assets/img/eri-266900.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/eri.jpg",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/12/Foto-na-sayt-.jpg": {
+  "path": "/assets/img/foto-na-sayt-ad6488.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/12/Foto-na-sayt-.jpg",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/04/D18E359D-60D8-4EBC-AA27-787E0FE02213.png": {
+  "path": "/assets/img/d18e359d-60d8-4ebc-aa27-787e0fe02213-da5808.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/04/D18E359D-60D8-4EBC-AA27-787E0FE02213.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2024/11/76.png": {
+  "path": "/assets/img/76-2d4218.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2024/11/76.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/09/DSC_7204-1-scaled.jpg": {
+  "path": "/assets/img/dsc-7204-1-scaled-ec18a2.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/09/DSC_7204-1-scaled.jpg",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-01_10-43-58.jpg": {
+  "path": "/assets/img/photo-2023-06-01-10-43-58-53cfae.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/photo_2023-06-01_10-43-58.jpg",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep1.jpg": {
+  "path": "/assets/img/dep1-bcb1db.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep1.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep2.jpg": {
+  "path": "/assets/img/dep2-32b797.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep2.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep5.jpg": {
+  "path": "/assets/img/dep5-6eee0f.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep5.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep4.jpg": {
+  "path": "/assets/img/dep4-e0aa85.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep4.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/ter2.jpg": {
+  "path": "/assets/img/ter2-801de9.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/ter2.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep6.jpg": {
+  "path": "/assets/img/dep6-fc3bc3.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/dep6.jpg",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/inf1.png": {
+  "path": "/assets/img/inf1-5730a3.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/inf1.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/inf2.png": {
+  "path": "/assets/img/inf2-dfadc4.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/inf2.png",
+  "kind": "card"
+ },
+ "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/medvid.png": {
+  "path": "/assets/img/medvid-610aca.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/themes/biomed/img/medvid.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/poslugy1.png": {
+  "path": "/assets/img/poslugy1-c1b63e.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/poslugy1.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/69.png": {
+  "path": "/assets/img/69-41e263.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/69.png",
+  "kind": "gallery"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/70.png": {
+  "path": "/assets/img/70-009b82.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/70.png",
+  "kind": "gallery"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/67.png": {
+  "path": "/assets/img/67-c8ae49.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/06/67.png",
+  "kind": "gallery"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/image-117-1.png": {
+  "path": "/assets/img/image-117-1-aa66e5.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/image-117-1.png",
+  "kind": "gallery"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/09/Dyzayn-bez-nazvy-3.png": {
+  "path": "/assets/img/dyzayn-bez-nazvy-3-ca43c8.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/09/Dyzayn-bez-nazvy-3.png",
+  "kind": "content"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2026/04/E93084FD-CC93-4D08-80D9-2045E9E4.webp": {
+  "path": "/assets/img/e93084fd-cc93-4d08-80d9-2045e9e4-8fb823.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2026/04/E93084FD-CC93-4D08-80D9-2045E9E4.webp",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/contacts1.png": {
+  "path": "/assets/img/contacts1-f12339.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/contacts1.png",
+  "kind": "hero"
+ },
+ "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/image-141.png": {
+  "path": "/assets/img/image-141-09c61b.webp",
+  "fallback": "https://center.biomed.lviv.ua/wp-content/uploads/2023/05/image-141.png",
+  "kind": "hero"
+ }
+}
