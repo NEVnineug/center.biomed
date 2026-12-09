@@ -927,14 +927,158 @@ ${pageHero({ crumbs, eyebrow: 'Онлайн-інструмент', title: 'Си�
    404
    ===================================================================== */
 export function notFound() {
+  // Illustrated 404 in the spirit of the clinic's lab: the "0" is an empty Petri dish under a magnifier.
+  const links = [
+    ['stethoscope', 'Послуги', '/poslugi/'],
+    ['scan-line', 'Діагностика', '/poslugi/diahnostyka/'],
+    ['test-tube', 'Аналізи', '/poslugi/laboratorna-diahnostyka/'],
+    ['users', 'Лікарі', '/fakhyvtsy/'],
+    ['receipt', 'Ціни', '/tsiny/'],
+    ['package', 'Пакети', '/paketni-propozytsii/'],
+    ['clipboard-list', 'Симптом-чекер', '/symptom-cheker/'],
+    ['map-pin', 'Контакти', '/contacts/'],
+  ];
   const body = `
-<section class="section notfound">
-  <div class="container container--narrow">
-    <p class="notfound__code">404</p>
-    <h1 class="h2 mt-2">Сторінку не знайдено</h1>
-    <p class="lead mt-2" style="margin-inline:auto">Можливо, вона була переміщена. Скористайтеся пошуком або перейдіть до основних розділів.</p>
-    <div class="btn-row mt-4" style="justify-content:center"><button class="btn" type="button" data-search-open>${icon('search')}Пошук по сайту</button><a class="btn btn--outline" href="/">На головну</a></div>
-    <div class="tag-list mt-4" style="justify-content:center">${[['Послуги', '/poslugi/'], ['Лікарі', '/fakhyvtsy/'], ['Ціни', '/tsiny/'], ['Контакти', '/contacts/']].map(([t, h]) => `<a class="chip" href="${h}">${t}</a>`).join('')}</div>
+<style>
+.bm404{position:relative;overflow:hidden;padding-block:clamp(3rem,2rem + 4vw,6rem) clamp(4rem,3rem + 4vw,7rem);background:radial-gradient(ellipse 60% 70% at 85% 40%,var(--brand-50),transparent 70%),linear-gradient(180deg,#fff,var(--ice-2))}
+.bm404__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(2rem,1rem + 4vw,4.5rem);align-items:center}
+.bm404__title{margin-top:1rem;font-size:clamp(2rem,1.35rem + 2.6vw,3.4rem);letter-spacing:-.035em;line-height:1.06}
+.bm404__lead{margin-top:1.1rem;max-width:40ch}
+.bm404 .btn-row{margin-top:1.75rem}
+.bm404__search{margin-top:1.5rem;max-width:520px}
+.bm404__search input{height:56px;background:#fff}
+.bm404__search .btn{min-height:44px}
+.bm404__label{margin:2rem 0 .75rem;font-family:var(--font-display);font-size:var(--fs-xs);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.bm404__links{display:flex;flex-wrap:wrap;gap:.5rem}
+.bm404__phone{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .75rem;margin-top:1.75rem;color:var(--muted);font-size:var(--fs-sm)}
+.bm404__phone a{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--font-display);font-weight:800;font-size:1.2rem;color:var(--ink);letter-spacing:-.01em}
+.bm404__phone a .i{color:var(--brand)}
+.bm404__phone a:hover{color:var(--brand-hover)}
+.bm404__phone small{color:var(--green-ink);font-weight:600;font-size:var(--fs-xs)}
+
+.bm404__art{position:relative;width:100%;max-width:580px;justify-self:center;padding:2.25rem 0 4.5rem}
+.bm404__art svg{width:100%;height:auto;background:none}
+.bm404__lens{transform-origin:280px 214px;animation:bm404Scan 9s ease-in-out infinite}
+.bm404__drop{animation:bm404Drop 3.2s cubic-bezier(.55,0,.85,.4) infinite}
+.bm404__ripple{transform-origin:280px 226px;transform-box:view-box;animation:bm404Ripple 3.2s ease-out infinite}
+.bm404__bub{animation:bm404Bub 3.4s ease-in infinite}
+.bm404__bub:nth-of-type(2){animation-delay:-1.1s}
+.bm404__bub:nth-of-type(3){animation-delay:-2.2s}
+.bm404__card{position:absolute;right:0;bottom:0;width:min(310px,70%);background:#fff;border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-lg);padding:1rem 1.1rem 1.05rem;font-size:.875rem;line-height:1.45}
+.bm404__card h2{display:flex;align-items:center;gap:.5rem;margin:0 0 .7rem;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-ink)}
+.bm404__card h2 .i{width:18px;height:18px}
+.bm404__card dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem .8rem;margin:0}
+.bm404__card dt{color:var(--muted)}
+.bm404__card dd{margin:0;font-weight:600;color:var(--ink)}
+.bm404__card dd.is-ok{color:var(--green-ink)}
+.bm404__badge{position:absolute;left:0;top:0;display:inline-flex;align-items:center;gap:.6rem;padding:.45rem .95rem .45rem .45rem;background:#fff;border-radius:999px;box-shadow:var(--shadow-md);font-family:var(--font-display);font-weight:700;font-size:.9rem;color:var(--ink);animation:bm404Float 6s ease-in-out infinite}
+.bm404__badge span{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--green-50);color:var(--green-ink)}
+.bm404__badge .i{width:18px;height:18px}
+
+@keyframes bm404Scan{0%,100%{transform:translate(-34px,-18px)}25%{transform:translate(30px,-26px)}50%{transform:translate(36px,22px)}75%{transform:translate(-28px,26px)}}
+@keyframes bm404Drop{0%{transform:translateY(0);opacity:0}12%{opacity:1}55%{transform:translateY(88px);opacity:1}60%,100%{transform:translateY(88px);opacity:0}}
+@keyframes bm404Ripple{0%,55%{transform:scale(.2);opacity:0}60%{opacity:.9}100%{transform:scale(1.6);opacity:0}}
+@keyframes bm404Bub{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-34px);opacity:0}}
+@keyframes bm404Float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (max-width:960px){.bm404__grid{grid-template-columns:minmax(0,1fr)}.bm404__art{max-width:540px}}
+@media (max-width:560px){
+  .bm404 .btn-row .btn{flex:1 1 100%}
+  .bm404__art{padding:2.75rem 0 0}
+  .bm404__card{position:relative;width:100%;margin-top:-.5rem}
+  .bm404__search input{padding-right:6.25rem}
+}
+@media (prefers-reduced-motion:reduce){.bm404__lens,.bm404__drop,.bm404__ripple,.bm404__bub,.bm404__badge{animation:none}.bm404__drop,.bm404__ripple{opacity:0}}
+</style>
+<section class="bm404" aria-labelledby="bm404-title">
+  <div class="container bm404__grid">
+    <div class="bm404__text">
+      <p class="eyebrow">Помилка 404</p>
+      <h1 class="bm404__title" id="bm404-title">Аналіз готовий: <span class="accent">сторінку не&nbsp;виявлено</span></h1>
+      <p class="lead bm404__lead">Не хвилюйтеся, з вами все гаразд — просто посилання застаріло або в адресі є помилка. Знайдіть потрібного лікаря чи послугу через пошук або перейдіть до основних розділів.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="/">На головну ${icon('arrow-right', 'i--arrow')}</a>${bookBtn('', 'Записатися на прийом', 'btn btn--outline')}</div>
+      <form class="bm404__search search-input" role="search" action="/poslugi/" onsubmit="return false">
+        ${icon('search')}
+        <label class="sr-only" for="bm404-q">Пошук по сайту</label>
+        <input id="bm404-q" type="search" placeholder="Лікар, послуга або аналіз" data-search-inline autocomplete="off">
+        <button class="btn btn--sm" type="submit">Знайти</button>
+      </form>
+      <p class="bm404__label">Основні розділи</p>
+      <nav class="bm404__links" aria-label="Основні розділи">${links.map(([ic, t, h]) => `<a class="chip" href="${h}">${icon(ic)}${t}</a>`).join('')}</nav>
+      <p class="bm404__phone">Підкажемо телефоном: <a href="${telHref}">${icon('phone')}${esc(site.phone)}</a><small>${esc(site.phoneNote || 'Безкоштовно по Україні')}</small></p>
+    </div>
+    <div class="bm404__art" aria-hidden="true">
+      <svg viewBox="0 0 560 420" focusable="false">
+        <defs>
+          <linearGradient id="bm404G1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d80c2"/><stop offset="1" stop-color="#0a74b1"/></linearGradient>
+          <linearGradient id="bm404G2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09b666"/><stop offset="1" stop-color="#067a45"/></linearGradient>
+          <radialGradient id="bm404Agar" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#fbfdf9"/><stop offset=".7" stop-color="#eef7f0"/><stop offset="1" stop-color="#dff0e6"/></radialGradient>
+          <radialGradient id="bm404Glass" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#e3f0f8" stop-opacity=".35"/></radialGradient>
+          <clipPath id="bm404DishClip"><circle cx="280" cy="226" r="70"/></clipPath>
+        </defs>
+
+        <!-- backdrop -->
+        <rect x="26" y="34" width="508" height="352" rx="40" fill="#edf3f6"/>
+        <g fill="none" stroke="#c6e0f1" stroke-width="1.5" opacity=".7"><path d="M60 110h70M60 128h44M430 330h70M456 348h44"/></g>
+        <!-- logo ribbons -->
+        <g opacity=".9"><rect x="486" y="58" width="10" height="44" rx="5" fill="#0d80c2"/><rect x="500" y="48" width="10" height="54" rx="5" fill="#09b666"/><rect x="474" y="76" width="44" height="9" rx="4.5" fill="#e4a830"/><rect x="496" y="88" width="30" height="9" rx="4.5" fill="#ea3036"/></g>
+
+        <!-- 4 . 4 -->
+        <g font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="214" text-anchor="middle" letter-spacing="-6">
+          <text x="124" y="302" fill="url(#bm404G1)">4</text>
+          <text x="436" y="302" fill="url(#bm404G2)">4</text>
+        </g>
+
+        <!-- Petri dish = the 0 -->
+        <ellipse cx="282" cy="306" rx="84" ry="10" fill="#082c44" opacity=".08"/>
+        <circle cx="280" cy="226" r="82" fill="#fff" stroke="#c6e0f1" stroke-width="3"/>
+        <circle cx="280" cy="226" r="72" fill="url(#bm404Agar)" stroke="#93c4e4" stroke-width="2"/>
+        <g clip-path="url(#bm404DishClip)">
+          <g fill="#09b666" opacity=".14"><circle cx="248" cy="200" r="3"/><circle cx="312" cy="252" r="2.5"/><circle cx="300" cy="190" r="1.8"/><circle cx="256" cy="262" r="2"/></g>
+          <circle class="bm404__ripple" cx="280" cy="226" r="18" fill="none" stroke="#0d80c2" stroke-width="2"/>
+        </g>
+        <path d="M228 176a72 72 0 0 1 58-22" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+
+        <!-- pipette -->
+        <g>
+          <rect x="268" y="40" width="24" height="40" rx="12" fill="#e4a830"/>
+          <rect x="271" y="76" width="18" height="8" rx="2" fill="#c98f1c"/>
+          <path d="M273 84h14l-4 52h-6z" fill="#fff" stroke="#93c4e4" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M276 112h8l-1.6 22h-4.8z" fill="#0d80c2" opacity=".55"/>
+          <path class="bm404__drop" d="M280 138c-3.4 5-5 7.6-5 10a5 5 0 0 0 10 0c0-2.4-1.6-5-5-10z" fill="#0d80c2"/>
+        </g>
+
+        <!-- magnifier -->
+        <g class="bm404__lens">
+          <circle cx="280" cy="214" r="34" fill="url(#bm404Glass)" stroke="#082c44" stroke-width="7"/>
+          <path d="M304 238l26 26" stroke="#082c44" stroke-width="11" stroke-linecap="round"/>
+          <path d="M262 200a22 22 0 0 1 16-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        </g>
+
+        <!-- test tubes rack -->
+        <g transform="translate(64 316)">
+          <rect x="0" y="34" width="176" height="14" rx="5" fill="#0b3a59"/>
+          <rect x="8" y="48" width="8" height="12" rx="2" fill="#0b3a59"/><rect x="160" y="48" width="8" height="12" rx="2" fill="#0b3a59"/>
+          <g stroke="#93c4e4" stroke-width="2" fill="#fff">
+            <path d="M20 -6h20v46a10 10 0 0 1-20 0z"/><path d="M54 -6h20v46a10 10 0 0 1-20 0z"/><path d="M88 -6h20v46a10 10 0 0 1-20 0z"/><path d="M122 -6h20v46a10 10 0 0 1-20 0z"/>
+          </g>
+          <path d="M22 18h16v22a8 8 0 0 1-16 0z" fill="#0d80c2"/>
+          <path d="M56 6h16v34a8 8 0 0 1-16 0z" fill="#09b666"/>
+          <path d="M90 22h16v18a8 8 0 0 1-16 0z" fill="#e4a830"/>
+          <path d="M124 12h16v28a8 8 0 0 1-16 0z" fill="#ea3036" opacity=".85"/>
+          <g fill="#fff"><circle class="bm404__bub" cx="30" cy="36" r="2.2"/><circle class="bm404__bub" cx="64" cy="30" r="1.8"/><circle class="bm404__bub" cx="132" cy="34" r="2"/></g>
+          <g><rect x="18" y="-12" width="24" height="8" rx="3" fill="#0d80c2"/><rect x="52" y="-12" width="24" height="8" rx="3" fill="#09b666"/><rect x="86" y="-12" width="24" height="8" rx="3" fill="#e4a830"/><rect x="120" y="-12" width="24" height="8" rx="3" fill="#ea3036"/></g>
+        </g>
+      </svg>
+      <div class="bm404__badge"><span>${icon('heart-pulse')}</span>З вами все гаразд</div>
+      <div class="bm404__card">
+        <h2>${icon('clipboard-list')}Результат дослідження</h2>
+        <dl>
+          <dt>Показник:</dt><dd>сторінка за адресою</dd>
+          <dt>Результат:</dt><dd>не виявлено</dd>
+          <dt>Рекомендація:</dt><dd class="is-ok">перейти на головну</dd>
+        </dl>
+      </div>
+    </div>
   </div>
 </section>`;
   return { path: '/404.html', file: '404.html', html: layout({ title: 'Сторінку не знайдено — Медичний центр «Біомед»', desc: 'Сторінку не знайдено. Перейдіть до послуг, лікарів, цін або контактів медичного центру «Біомед» у Львові.', path: '/404.html', body, noindex: true }) };
